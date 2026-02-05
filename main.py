@@ -5,7 +5,7 @@ from flask import request
 from flask_cors import CORS
 from flask import render_template  
 
-client = genai.Client(api_key='AIzaSyBs3XM_TokIwnAk0vYrvJ4339Z0J5oJL2c')
+client = genai.Client(api_key='Add api')
 
 app = Flask(__name__)
 CORS(app)
